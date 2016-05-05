@@ -20,6 +20,16 @@ Middle Ware Solutions
 
 Patterns
 
+Caching
+
+Logging
+
+Queues
+
+Web Security
+
+Data Security
+
 Enterprise Development
 
 SQL & No SQL Databases
