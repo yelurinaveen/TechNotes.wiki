@@ -11,4 +11,4 @@ When it comes to programming , there are various nuances of application programm
 * Keep track of your technology exposure and plan for learning a new technology every month.
 
 **Why this notes?:**
-Let me take an example - Data Security?. How can we make sure that your application has its data secured to a certain level? There is no starting point for this and many get lost in searching for best practices , browsing through hundred's of pages. In this notes I tried to compile my experience with various implementations, learning with a more meaningful & easy to understand approach. It is definitely not a one stop solution, but definitely a starting point. Enjoy!!!!
+Let me take an example - Data Security. How can we make sure that your application has its data secured to a certain level? There is no starting point for this and many get lost in searching for best practices, browsing through hundred's of pages. In this notes I tried to compile my experience with various implementations & learning with a more meaningful & easy to understand approach. It is definitely not a one stop solution, but definitely a starting point. Enjoy!!!!
