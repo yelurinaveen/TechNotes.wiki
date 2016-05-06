@@ -1,4 +1,4 @@
-To have more focus, I came up with below zones and will keep editing this space depending on future requirements.
+For a more focused approach, I came up with below zones and will keep editing this space depending on future requirements.
 
 Programming Languages
 
