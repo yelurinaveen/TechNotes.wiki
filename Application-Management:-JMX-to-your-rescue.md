@@ -31,5 +31,7 @@ _**Food for thought:**_
 _**Further Resources:**_
 
 [JMX Wiki](https://en.wikipedia.org/wiki/Java_Management_Extensions)
+
 [JMX Specification](http://www.oracle.com/technetwork/articles/javase/jmx-138825.html)
+
 [JMX for dummies](http://mathdotrandom.blogspot.com/2010/09/jmx-tutorial-for-dummies.html)
