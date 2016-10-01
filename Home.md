@@ -1,8 +1,8 @@
 For a more focused approach, I came up with below zones and will keep editing this space depending on future requirements.
 
-[Front End Markup Languages](https://github.com/yelurinaveen/TechNotes/wiki/Front-End-Markup-Languages)
+Front End Markup Languages
 
-Application Management
+[Application Management](https://github.com/yelurinaveen/TechNotes/wiki/Front-End-Markup-Languages)
 
 Styling
 
