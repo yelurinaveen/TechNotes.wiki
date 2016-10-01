@@ -2,7 +2,7 @@ For a more focused approach, I came up with below zones and will keep editing th
 
 Front End Markup Languages
 
-[Application Management](https://github.com/yelurinaveen/TechNotes/wiki/Front-End-Markup-Languages)
+[Application Management](https://github.com/yelurinaveen/TechNotes/wiki/Application-Management:-JMX-to-your-rescue)
 
 Styling
 
