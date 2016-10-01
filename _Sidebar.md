@@ -2,6 +2,8 @@ Programming Languages
 
 [Front End Markup Languages](https://github.com/yelurinaveen/TechNotes/wiki/Front-End-Markup-Languages)
 
+[Application Management] (https://github.com/yelurinaveen/TechNotes/wiki/Application-Management:-JMX-to-your-rescue)
+
 Styling
 
 Client Side scripting
