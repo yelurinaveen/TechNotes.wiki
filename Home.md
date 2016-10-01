@@ -2,6 +2,8 @@ For a more focused approach, I came up with below zones and will keep editing th
 
 [Front End Markup Languages](https://github.com/yelurinaveen/TechNotes/wiki/Front-End-Markup-Languages)
 
+Application Management
+
 Styling
 
 Client Side scripting
